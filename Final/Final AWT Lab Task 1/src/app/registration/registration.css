@@ -1,0 +1,46 @@
+
+.registration-container {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.registration-header nav {
+  display: flex;
+  gap: 20px;
+}
+
+.registration-header nav a {
+  text-decoration: none;
+}
+
+.registration-main {
+  margin: 30px 0;
+}
+
+.registration-card {
+  border: 1px solid black;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.registration-button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.registration-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.registration-table th,
+.registration-table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+.registration-message {
+  padding: 8px;
+  border: 1px solid black;
+}
